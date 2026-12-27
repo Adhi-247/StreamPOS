@@ -1,0 +1,31 @@
+# Environment variables and secrets
+**/.env
+**/.env.*
+!**/.env.example
+
+# Frontend
+**/node_modules/
+**/.next/
+**/out/
+**/coverage/
+
+# Backend
+**/target/
+**/*.class
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Security
+*.pem
+*.key
+
+# Database and logs
+**/data/
+*.log
+
+# Operating system
+.DS_Store
+Thumbs.db
