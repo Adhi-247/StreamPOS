@@ -58,7 +58,7 @@ Offline-First Modular Monolithic Architecture
 
 ## Project Status
 
-Currently under development.
+Requirements and initial design phase; implementation has not started.
 
 ## Developer
 

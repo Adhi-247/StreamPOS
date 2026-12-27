@@ -39,4 +39,3 @@ Offline-First Modular Monolithic Architecture
 
 Requirements and initial design phase.
 Scope subject to instructor approval.
-S
