@@ -58,8 +58,7 @@ Offline-First Modular Monolithic Architecture
 
 ## Project Status
 
-Backend scaffold initialized; business features and database integration have not
-been implemented.
+Requirements and initial design phase; implementation has not started.
 
 ## Developer
 
